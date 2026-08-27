@@ -1,88 +1,166 @@
-# SQL Project: Music Store Analysis
+# 🎵 Music Store Analysis — SQL Project
 
-Read the full detailed article <a href="https://avishek-choudhary.github.io/projects/Music%20Store.html">here</a>.
+## 📌 Project Overview
 
-## Description
+**Music Store Analysis** is a SQL-based data analysis project that explores customer purchases, music genres, artists, tracks, invoices, and sales performance for an online music store.
 
-This project uses SQL to analyze the dataset of an online music store. The goal of the project is to answer a set of questions about the store's business performance and help in its growth by making better decisions.
+The objective of this project is to use SQL to answer important business questions and extract actionable insights from the store's transactional data.
 
-## Installation
-
-To run this project on your machine you need to install any SQL-supported DBMS then follow the steps below:
-1. Create a database.
-2. Create tables using the schema diagram provided below.
-3. Import csv files provided in the <a href="https://github.com/avishek09/Music-Store-Analysis/tree/main/dataset">dataset</a> folder.
-
-Note: If you are using PostgreSQL then restore the <a href="https://github.com/avishek09/Music-Store-Analysis/blob/main/music_store_db_backup">backup</a> file of the database and save yourself some time.
-
-## Schema Diagram
-
-![Schema Diagram](https://github.com/avishek09/Music-Store-Analysis/assets/75924699/993e1d5d-0ae0-4034-9e20-202a2916c84c)
-
-<!-- ## Usage
-
-Provide instructions and examples for use. Include screenshots as needed.
-
-To add a screenshot, create an `assets/images` folder in your repository and upload your screenshot to it. Then, using the relative filepath, add it to your README using the following syntax:
-
-    ```md
-    ![schema](MusicDatabaseSchema.png)
-    ``` -->
-
-## Database and Tools
-
-* Postgre SQL
-* PgAdmin4
-
-## Credits
-
-Throughout the development of this project, I have sought inspiration from a pivotal video source: https://youtu.be/VFIuIjswMKM
-
-## License
-
-You can use this dataset to build your own project and practice your SQL skills.
+The analysis focuses on understanding **customer behavior, sales trends, popular music, and geographic performance** to help the business make data-driven decisions.
 
 ---
 
-## Badges
+## 🛠️ Tech Stack
 
-![postgresql](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)
+* **PostgreSQL**
+* **pgAdmin 4**
+* **SQL**
 
-## Questions Answered
+### SQL Concepts Used
 
-The following are a few of the questions that are answered in the project (check out <a href="https://github.com/avishek09/Music-Store-Analysis/blob/main/analysis.sql">analysis.sql</a> file for the rest):
+* SELECT statements
+* Filtering with `WHERE`
+* Sorting with `ORDER BY`
+* Aggregations
+* `GROUP BY`
+* `HAVING`
+* Multiple table `JOIN`s
+* Subqueries
+* Common Table Expressions (CTEs)
+* Aggregate functions
+* Window functions
+* Date and time analysis
 
-* What are the most popular genres of music?
-* What are the most popular artists?
-* What are the most popular songs?
+---
+
+## 📂 Project Structure
+
+```text
+Music---Store--Analysis/
+│
+├── analysis.sql
+├── music_store_db_query.txt
+├── dataset/
+└── README.md
+```
+
+---
+
+## ⚙️ How to Run the Project
+
+### 1. Install PostgreSQL
+
+Install PostgreSQL and pgAdmin 4 on your system.
+
+### 2. Create the Database
+
+Create a new PostgreSQL database for the music store dataset.
+
+### 3. Create the Tables
+
+Create the required tables using the database schema.
+
+### 4. Import the Dataset
+
+Import the CSV files into the corresponding PostgreSQL tables.
+
+### 5. Run the SQL Analysis
+
+Open `analysis.sql` in pgAdmin 4 and execute the queries to reproduce the analysis and results.
+
+---
+
+## 🗂️ Database Schema
+
+The project contains tables representing different aspects of the music store, including:
+
+* Customers
+* Invoices
+* Invoice Lines
+* Tracks
+* Albums
+* Artists
+* Genres
+* Media Types
+* Employees
+* Playlists
+
+These tables are connected through primary and foreign-key relationships and are analyzed using SQL joins and aggregations.
+
+---
+
+## 🔎 Business Questions Answered
+
+The analysis answers questions such as:
+
+* What are the most popular music genres?
+* Which artists generate the most sales?
+* Which songs are purchased most frequently?
 * What are the average prices of different types of music?
-* What are the most popular countries for music purchases?
+* Which countries generate the most purchases?
+* Which customers contribute the most revenue?
+* What are the top-performing artists and tracks?
+* How does customer purchasing behavior vary across countries?
 
-## Results
+---
 
-The results of the project are as follows:
+## 📊 Key Findings
 
-* The most popular genre of music is "Rock".
-* The most popular artist is "Queens".
-* The most popular song is "War Pigs".
-* The average price of an album is $1.
-* The most popular country for music purchases is the United States.
+Some of the major findings from the analysis include:
 
-## Conclusion
+* 🎸 **Rock** is the most popular music genre.
+* 🎤 **Queen** is among the highest-performing artists in the dataset.
+* 🎵 **War Pigs** is one of the most purchased tracks.
+* 💰 The average album price is approximately **$1**.
+* 🇺🇸 The **United States** generates the highest number of music purchases.
 
-The project was successful in answering the set of questions about the store's business performance. The results of the project can be used by the store to make decisions about its marketing and product offerings.
+These insights can help identify popular content, high-value markets, and customer purchasing patterns.
 
+---
 
-<!--## How to Contribute
+## 💡 Business Insights
 
-If you created an application or package and would like other developers to contribute it, you can include guidelines for how to do so. The [Contributor Covenant](https://www.contributor-covenant.org/) is an industry standard, but you can always write your own if you'd prefer.-->
+The analysis demonstrates how SQL can be used to transform raw transactional data into useful business insights.
 
+The results can help a music store:
 
+* Identify high-demand genres and artists.
+* Understand customer purchasing behavior.
+* Focus marketing efforts on high-performing markets.
+* Identify valuable customers.
+* Optimize music recommendations.
+* Make better data-driven business decisions.
 
-<!-- ## Conclusion
+---
 
-The project was successful in answering the set of questions about the store's business performance. The results of the project can be used by the store to make decisions about its marketing and product offerings.
+## 📈 What I Learned
 
+Through this project, I strengthened my understanding of:
 
-I hope this is helpful! -->
+* Relational database structures.
+* Writing complex SQL queries.
+* Joining multiple tables.
+* Aggregating and summarizing large datasets.
+* Using SQL for business analysis.
+* Translating business questions into analytical queries.
+* Extracting actionable insights from transactional data.
+
+---
+
+## 🙏 Credits
+
+This project was developed as a SQL learning and portfolio project. The analysis was inspired by publicly available Music Store SQL tutorials and datasets.
+
+The SQL queries and analysis were used as an opportunity to practice PostgreSQL and develop practical data-analysis skills.
+
+---
+
+## 📄 License
+
+This project is intended for educational and SQL practice purposes.
+
+---
+
+## ⭐ Project
+
+If you found this project useful, consider giving the repository a ⭐ on GitHub.
